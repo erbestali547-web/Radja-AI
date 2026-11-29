@@ -21,11 +21,11 @@ jobs:
 
       - name: Download Gradle
         run: |
-          wget https://services.gradle.org/distributions/gradle-8.7-bin.zip
-          unzip -q gradle-8.7-bin.zip
+          wget https://services.gradle.org/distributions/gradle-9.3.1-bin.zip
+          unzip -q gradle-9.3.1-bin.zip
 
       - name: Build Debug APK
-        run: ./gradle-8.7/bin/gradle assembleDebug
+        run: ./gradle-9.3.1/bin/gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
