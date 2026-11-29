@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TrouveTout</string>
+    <string name="app_name">Radja AI</string>
     <string name="default_web_client_id">1234567890-abcdefghijklmnopqrstuvwxyz.apps.googleusercontent.com</string>
+    <string name="cd_radja_logo">Radja AI</string>
+    <string name="auth_title">Bienvenue sur Radja AI</string>
+    <string name="auth_subtitle">Connecte-toi pour continuer</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="login">Se connecter</string>
+    <string name="signup">Créer un compte</string>
+    <string name="continue_with_google">Continuer avec Google</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="no_account">Pas encore de compte ?</string>
+    <string name="have_account">Déjà un compte ?</string>
 </resources>
