@@ -5,6 +5,16 @@
     <string name="cd_radja_logo">Radja AI</string>
     <string name="auth_title">Bienvenue sur Radja AI</string>
     <string name="auth_subtitle">Connecte-toi pour continuer</string>
+    <string name="auth_google_button">Continuer avec Google</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Mot de passe</string>
+    <string name="auth_login">Se connecter</string>
+    <string name="auth_signup">Créer un compte</string>
+    <string name="auth_forgot_password">Mot de passe oublié ?</string>
+    <string name="auth_no_account">Pas encore de compte ?</string>
+    <string name="auth_have_account">Déjà un compte ?</string>
+    <string name="auth_or">ou</string>
+    <string name="auth_continue">Continuer</string>
     <string name="email">Email</string>
     <string name="password">Mot de passe</string>
     <string name="login">Se connecter</string>
