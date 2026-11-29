@@ -1,28 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Radja AI</string>
-    <string name="tagline">Votre intelligence personnelle</string>
-    <string name="nav_home">Accueil</string>
-    <string name="nav_studio">Images</string>
-    <string name="nav_history">Historique</string>
-    <string name="nav_profile">Profil</string>
-    <string name="auth_title">Bienvenue sur Radja AI</string>
-    <string name="auth_subtitle">Conversations intelligentes, rédaction, code, traduction, voix et création d\'images — synchronisés en sécurité.</string>
-    <string name="auth_google_button">Continuer avec Google</string>
-    <string name="auth_security_note">Authentification chiffrée via Google &amp; Firebase. Aucune clé API exposée sur l\'appareil.</string>
-    <string name="chat_input_placeholder">Posez une question à Radja AI...</string>
-    <string name="studio_input_placeholder">Décrivez l\'image à créer avec Radja AI...</string>
-    <string name="cd_radja_logo">Logo Radja AI</string>
-    <string name="cd_send_message">Envoyer le message</string>
-    <string name="cd_microphone">Activer la saisie vocale</string>
-    <string name="cd_image_studio">Ouvrir le studio d\'images</string>
-    <string name="cd_attach_image">Joindre une image</string>
-    <string name="cd_voice_mode">Mode conversation vocale</string>
-    <string name="cd_read_aloud">Lire la réponse à voix haute</string>
-    <string name="cd_stop_reading">Arrêter la lecture vocale</string>
-    <string name="cd_copy_text">Copier le texte</string>
-    <string name="cd_share_response">Partager la réponse</string>
-    <string name="cd_new_chat">Nouvelle conversation</string>
-    <string name="cd_delete_conversation">Supprimer la conversation</string>
-    <string name="cd_pin_conversation">Épingler la conversation</string>
-    <string name="error_generic">Une erreur est survenue. Veuillez réessayer.</string>
+    <string name="app_name">TrouveTout</string>
+    <string name="default_web_client_id">1234567890-abcdefghijklmnopqrstuvwxyz.apps.googleusercontent.com</string>
 </resources>
