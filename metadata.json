@@ -1,0 +1,6 @@
+{
+  "name": "Radja AI",
+  "description": "Assistant d'intelligence artificielle moderne, rapide et sécurisé pour conversations, rédaction, traduction, programmation et génération d'images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

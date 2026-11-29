@@ -1,0 +1,78 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile and AI assistant preferences.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "displayName": { "type": "string", "description": "User display name (1-80 chars)." },
+        "email": { "type": "string", "description": "Optional user email address." },
+        "photoUrl": { "type": "string", "description": "Optional profile avatar URL." },
+        "bio": { "type": "string", "description": "Optional user bio or context for AI personalization." },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["fr", "en"],
+          "description": "Preferred UI and AI response language."
+        },
+        "voiceAutoRead": { "type": "boolean", "description": "Whether voice mode reads AI replies aloud automatically." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp of creation." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp of last update." }
+      },
+      "required": ["userId", "displayName", "preferredLanguage", "voiceAutoRead", "createdAt", "updatedAt"]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "An AI conversation thread belonging to a user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "title": { "type": "string", "description": "Conversation title (1-120 chars)." },
+        "category": {
+          "type": "string",
+          "enum": ["general", "writing", "translation", "study", "coding", "problem_solving", "ideas", "image"],
+          "description": "Assistant mode/category."
+        },
+        "lastMessagePreview": { "type": "string", "description": "Snippet of the latest message (0-200 chars)." },
+        "messageCount": { "type": "integer", "description": "Number of messages in the conversation." },
+        "pinned": { "type": "boolean", "description": "Whether the conversation is pinned in history." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp of creation." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp of last activity." }
+      },
+      "required": ["userId", "title", "category", "lastMessagePreview", "messageCount", "pinned", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "A single message within a user's conversation.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Denormalized Firebase Auth UID of the owner." },
+        "conversationId": { "type": "string", "description": "Parent conversation document ID." },
+        "role": { "type": "string", "enum": ["user", "model"], "description": "Message author role." },
+        "content": { "type": "string", "description": "Message text content (0-32000 chars)." },
+        "mode": {
+          "type": "string",
+          "enum": ["general", "writing", "translation", "study", "coding", "problem_solving", "ideas", "image"],
+          "description": "Assistant mode used for this turn."
+        },
+        "imageFileName": { "type": "string", "description": "Optional local filename of a generated or attached image." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp of message creation." }
+      },
+      "required": ["userId", "conversationId", "role", "content", "mode", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and assistant preferences isolated per authenticated user."
+    },
+    "/users/{userId}/conversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/Conversation" },
+      "description": "Conversations owned by the authenticated user."
+    },
+    "/users/{userId}/conversations/{conversationId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Messages inside an authenticated user's conversation."
+    }
+  }
+}
