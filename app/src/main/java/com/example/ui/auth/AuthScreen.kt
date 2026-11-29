@@ -138,7 +138,7 @@ fun AuthScreen(
                 ) {
                     Image(
                         painter = painterResource(id = R.drawable.img_radja_logo),
-                        contentDescription = stringResource(R.string.cd_radja_logo),
+                        contentDescription = stringResource(R.string.app_name),
                         modifier = Modifier.fillMaxSize(),
                         contentScale = ContentScale.Crop
                     )
