@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Radja AI</string>
-    <string name="default_web_client_id">1234567890-abcdefghijklmnopqrstuvwxyz.apps.googleusercontent.com</string>
-    <string name="cd_radja_logo">Radja AI</string>
-    <string name="auth_title">Ton studio IA, partout avec toi</string>
-    <string name="auth_subtitle">Discute, crée, traduis et apprends avec Radja AI.</string>
-    <string name="auth_google_button">Continuer avec Google</string>
-    <string name="auth_security_note">Connexion sécurisée via Google. Aucun mot de passe à retenir.</string>
+    <string name="auth_title">Bienvenue sur Radja AI</string>
+    <string name="auth_subtitle">Connecte-toi pour continuer</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="signup_button">Créer un compte</string>
+    <string name="login_error">Échec de la connexion</string>
+    <string name="signup_error">Échec de l\'inscription</string>
+    <string name="empty_fields_error">Veuillez remplir tous les champs</string>
+    <string name="chat_input_placeholder">Pose ta question à Radja...</string>
+    <string name="chat_title">Radja AI</string>
+    <string name="send_button">Envoyer</string>
+    <string name="welcome_message">Bonjour, je suis Radja. Comment puis-je t\'aider ?</string>
 </resources>
